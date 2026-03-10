@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Assignment3</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav>
+    <h2 id="greeting">Hello, User</h2>
+  </nav>
+
+  <div id="boxes-container">
+    <div class="box" id="red-box" onclick="fillBox('red-box', 'red')">Red</div>
+    <div class="box" id="blue-box" onclick="fillBox('blue-box', 'blue')">Blue</div>
+    <div class="box" id="green-box" onclick="fillBox('green-box', 'green')">Green</div>
+    <div class="box" id="yellow-box" onclick="fillBox('yellow-box', 'yellow')">Yellow</div>
+  </div>
+
+  <div id="input-container">
+    <input type="text" id="name-input" placeholder="Enter name" />
+    <button onclick="greetUser()">Greet</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
